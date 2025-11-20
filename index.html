@@ -1,0 +1,241 @@
+ <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Salt'n Pepper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="#"><img src="data:image/png;base64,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" alt="Salt'n Pepper Logo"></a>
+      </div>
+
+      <!-- CSS-only hamburger -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="hamburger" aria-label="Open menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </label>
+
+      <nav class="main-nav" role="navigation" aria-label="Main menu">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#deals">Deals</a></li> 
+          <li><a href="#branches">Branches</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO / Banner -->
+  <section class="hero">
+    <img src="https://static.tossdown.com/images/dbe22fad-fec9-4134-873d-555fc1d8eb3d.webp" alt="Salt'n Pepper Banner" class="hero-img">
+    <div class="hero-content container">
+      <h1>Salt'n Pepper</h1>
+      <p class="muted">Fresh, hot & delicious — taste the difference.</p>
+      <a href="#menu" class="btn">View Menu</a>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu" class="menu-section container">
+    <div class="section-head">
+      <h2>Our Menu</h2>
+      <p class="muted">Popular & best-selling items</p>
+    </div>
+
+    <div class="menu-grid">
+      <article class="menu-item">
+        <img src="https://i0.wp.com/binjalsvegkitchen.com/wp-content/uploads/2025/05/Veg-Kofta-Biryani-H1.jpg?fit=600%2C900&ssl=1" alt="Dish 1">
+        <div class="item-body">
+          <h3>Special Biryani</h3>
+          <p class="muted">Aromatic basmati rice cooked with tender chicken & spices.</p>
+          <div class="item-footer">
+            <div class="price">PKR 450</div>
+            <a href="#contact" class="small-btn">Order</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-item">
+        <img src="https://www.thespruceeats.com/thmb/UpVWAcHnFEe_KvQpYsR1a7U-WY0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/SES-your-best-grilled-burger-recipe-7511041-hero-C-c5080fa5f97c4c2b908968527f8a851b.jpg" alt="Dish 2">
+        <div class="item-body">
+          <h3>Beef Burger</h3>
+          <p class="muted">Juicy beef patty with fresh veg & special sauce.</p>
+          <div class="item-footer">
+            <div class="price">PKR 350</div>
+            <a href="#contact" class="small-btn">Order</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUIdVNXZrEmgOeFZLdRgBaFvZBmS4sWqAjfQ&s" alt="Dish 3">
+        <div class="item-body">
+          <h3>Grilled Sandwich</h3>
+          <p class="muted">Toasted bread with melted cheese and grilled veggies.</p>
+          <div class="item-footer">
+            <div class="price">PKR 220</div>
+            <a href="#contact" class="small-btn">Order</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo-yEQFkBTlySNv8Y-Vr-sdATg1tzy_kO2rg&s" alt="Dish 4">
+        <div class="item-body">
+          <h3>French Fries</h3>
+          <p class="muted">Crispy golden fries with choice of dips.</p>
+          <div class="item-footer">
+            <div class="price">PKR 120</div>
+            <a href="#contact" class="small-btn">Order</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6ka-uKuCtT9PK9XJkVVHv9Gj6-iFf5ZqmhQ&s" alt="Dish 5">
+        <div class="item-body">
+          <h3>BBQ Platter</h3>
+          <p class="muted">Mixed grill served with salad & chutney.</p>
+          <div class="item-footer">
+            <div class="price">PKR 850</div>
+            <a href="#contact" class="small-btn">Order</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-item">
+        <img src="https://www.shutterstock.com/image-photo/desi-spicy-chicken-karahi-seal-260nw-2579767669.jpg" alt="Dish 6">
+        <div class="item-body">
+          <h3>Desi Karahi</h3>
+          <p class="muted">Traditional karahi cooked in special spices.</p>
+          <div class="item-footer">
+            <div class="price">PKR 650</div>
+            <a href="#contact" class="small-btn">Order</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- DEALS -->
+  <section id="deals" class="deals-section container">
+    <div class="section-head">
+      <h2>Deals & Combos</h2>
+      <p class="muted">Save more with these combos</p>
+    </div>
+
+    <div class="deals-grid">
+      <div class="deal-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROh9t9QB1dYMIqo9s4Ww5_7QxpmOrJ4cdBxA&s" alt="deal 1">
+          <h4>Family Biryani Deal</h4>
+          <p class="muted">Serves 4 — includes raita & salad.</p>
+          <div class="price">PKR 1599</div>
+        </div>
+      </div>
+
+      <div class="deal-card">
+        <img src="https://img.freepik.com/premium-photo/burger-combo-three-different-types-hamburgers_434193-9087.jpg" alt="Deal 2">
+        <div class="deal-body">
+          <h4>Burger Combo</h4>
+          <p class="muted">Burger + fries + drink.</p>
+          <div class="price">PKR 599</div>
+        </div>
+      </div>
+
+      <div class="deal-card">
+        <img src="https://i.ytimg.com/vi/C6u9U74WO18/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAVac9nEnyUXB58BR5mkqxccuOyrg" alt="Deal 3">
+        <div class="deal-body">
+          <h4>Weekend Platter</h4>
+          <p class="muted">Special weekend discount platter.</p>
+          <div class="price">PKR 1299</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRANCHES -->
+  <section id="branches" class="branches-section container">
+    <div class="section-head">
+      <h2>Our Branches</h2>
+      <p class="muted">Find a location near you</p>
+    </div>
+
+    <div class="branch-grid">
+      <div class="branch">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShblkZ9N56CWGnRG-t5MzCqsuNNgNwunOC-Q&s" alt="Branch Lahore">
+        <div class="branch-info">
+          <h4>Lahore</h4>
+          <p class="muted">Main Boulevard, Lahore</p>
+        </div>
+      </div>
+
+      <div class="branch">
+        <img src="https://images-beta.tossdown.com/site/eeedfcd2-f134-4748-a257-8f9eb00fe082.webp" alt="Branch Islamabad">
+        <div class="branch-info">
+          <h4>Islamabad</h4>
+          <p class="muted">F-7 Markaz, Islamabad</p>
+        </div>
+      </div>
+
+      <div class="branch">
+        <img src="https://static.tossdown.com/site/6b8657b7-91ec-4e06-a06c-5cad0d70606d.webp" alt="Branch Karachi">
+        <div class="branch-info">
+          <h4>Karachi</h4>
+          <p class="muted">Clifton, Karachi</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / ORDER FORM -->
+  <section id="contact" class="contact-section container">
+    <div class="section-head">
+      <h2>Contact & Order</h2>
+      <p class="muted">Call or message to place your order</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h4>Phone</h4>
+        <p class="muted">021-XXXXXXX</p>
+      </div>
+      <div class="contact-card">
+        <h4>Address</h4>
+        <p class="muted">Sample Road, Karachi</p>
+      </div>
+      <div class="contact-card">
+        <h4>Hours</h4>
+        <p class="muted">Mon–Sun: 11:00 — 23:00</p>
+      </div>
+    </div>
+
+    <form class="order-form" onsubmit="return false;">
+      <div class="form-row">
+        <input type="text" placeholder="Full name" required>
+        <input type="tel" placeholder="Phone number" required>
+      </div>
+      <textarea placeholder="Your order / message" required></textarea>
+      <button class="btn" type="submit">Send Order</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <img src="data:image/png;base64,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" alt="Logo" class="footer-logo">
+        <p class="muted">© <span class="year">2025</span> Salt'n Pepper Restaurants</p>
+      </div>
+      <div class="footer-right muted">Designed for MUHAMMAD HASAN  & MUHAMMAD ALI </div>
+    </div>
+  </footer>
+</body>
+</html>
